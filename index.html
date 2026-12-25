@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <h1 id="greeting">Привет, незнакомец!</h1>
+      <button type="button" id="themeBtn" class="btn-secondary">Сменить тему</button>
+    </div>
+
+    <div class="meta">
+      <p id="visitsText">Ты заходишь на страницу уже 1 раз</p>
+      <p id="lastVisitText">Последний заход: первый раз</p>
+    </div>
+
+    <div class="row">
+      <input type="text" id="nameInput" placeholder="Введите ваше имя">
+      <button type="button" id="saveNameBtn">Запомнить</button>
+    </div>
+
+    <div class="color-box">
+      <label for="colorInput" style="margin: 0;">Любимый цвет фона:</label>
+      <input type="color" id="colorInput">
+      <button type="button" id="resetColorBtn" class="btn-secondary">Сбросить цвет</button>
+    </div>
+
+    <label for="noteInput">Заметки</label>
+    <textarea id="noteInput" placeholder="Напишите заметку..."></textarea>
+
+    <div class="note-actions">
+      <div class="note-buttons">
+        <button type="button" id="saveNoteBtn">Сохранить заметку</button>
+        <button type="button" id="deleteNoteBtn" class="btn-secondary">Удалить заметку</button>
+      </div>
+      <span id="noteStatus" class="save-status"></span>
+    </div>
+
+    <div class="footer-actions">
+      <button type="button" id="clearAllBtn" class="btn-danger">Очистить всё</button>
+    </div>
+  </div>
+
+<script src="./script.js"></script>
+</body>
+</html>
